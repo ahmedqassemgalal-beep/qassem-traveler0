@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qassem Traveler | السفر والسياحة والتطوع حول العالم</title>
+    <meta name="description" content="اكتشف العالم مع Qassem Traveler. محتوى عن السفر والسياحة، الدول والمدن، أوروبا، فرص التطوع حول العالم ونصائح تساعدك قبل السفر.">
+    <meta name="keywords" content="السفر, السياحة, السفر إلى أوروبا, السفر حول العالم, التطوع في أوروبا, التطوع حول العالم, فرص التطوع, الدول الأوروبية, وجهات سياحية, نصائح السفر, السفر والسياحة">
+    <meta name="author" content="Qassem Traveler">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Qassem Traveler | السفر والسياحة والتطوع حول العالم">
+    <meta property="og:description" content="اكتشف العالم مع Qassem Traveler. محتوى عن السفر والسياحة، الدول والمدن، أوروبا، فرص التطوع حول العالم ونصائح تساعدك قبل السفر.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://www.youtube.com/@QassemTraveler">
+
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-hover: #0369a1;
+            --accent: #f59e0b;
+            --accent-hover: #d97706;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.1);
+            --radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-main);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: #ff0000;
+            color: #ffffff;
+            box-shadow: 0 10px 25px rgba(255, 0, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #cc0000;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(255, 0, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Header / Navbar */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 140px 0 80px;
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(2, 132, 199, 0.15);
+            border: 1px solid rgba(2, 132, 199, 0.3);
+            color: #38bdf8;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.25;
+            background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Section Global Styles */
+        section {
+            padding: 90px 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 12px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(2, 132, 199, 0.4);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Section 2 & 3: About Channel & Ahmed */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .about-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .about-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(2, 132, 199, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .about-card h3 {
+            font-size: 1.6rem;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .about-card p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Section 4: What You Will Find */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Section 5: Travel & Volunteering */
+        .volunteering-banner {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.95)), 
+                        url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80') center/cover;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            padding: 60px 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .volunteering-text h3 {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .volunteering-text p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .volunteering-tags {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #38bdf8;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .volunteering-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .visual-circle {
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            opacity: 0.15;
+            position: absolute;
+            filter: blur(30px);
+        }
+
+        .visual-box {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 30px;
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+        }
+
+        /* Section 6: Destinations */
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .destination-card {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            height: 250px;
+            border: 1px solid var(--border-color);
+        }
+
+        .destination-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .destination-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .destination-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.2) 60%, transparent 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+        }
+
+        .destination-overlay h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .destination-overlay span {
+            font-size: 0.85rem;
+            color: #38bdf8;
+            font-weight: 600;
+        }
+
+        /* Section 7: Why Follow */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .why-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .why-icon {
+            background: rgba(2, 132, 199, 0.1);
+            color: var(--primary);
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .why-text h3 {
+            font-size: 1.15rem;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+
+        /* Section 8: Featured Content */
+        .featured-banner {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            padding: 50px 30px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .featured-banner i {
+            font-size: 3.5rem;
+            color: #ff0000;
+            margin-bottom: 20px;
+        }
+
+        .featured-banner h3 {
+            font-size: 1.8rem;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .featured-banner p {
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        /* Section 9: Final CTA */
+        .cta-section {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), 
+                        url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=80') center/cover;
+            text-align: center;
+            padding: 100px 0;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .cta-content h2 {
+            font-size: 2.8rem;
+            color: #fff;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .cta-content p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto 35px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            background-color: #090d16;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .footer-logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .footer-quote {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: #ff0000;
+            font-size: 1.1rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: #cc0000;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.05rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .volunteering-banner {
+                grid-template-columns: 1fr;
+                padding: 30px 20px;
+            }
+
+            .cta-content h2 {
+                font-size: 2.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-compass"></i>
+                <span>Qassem Traveler</span>
+            </a>
+            <a href="http://www.youtube.com/@QassemTraveler" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">
+                <i class="fa-brands fa-youtube"></i>
+                اشترك الآن
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-plane-departure"></i>
+                عالم السفر واكتشاف الوجهات
+            </div>
+            <h1>اكتشف العالم من منظور مختلف 🌍</h1>
+            <p>Qassem Traveler — محتوى عن السفر والسياحة والتجارب حول العالم، من أجمل الوجهات في أوروبا إلى فرص التطوع واكتشاف طرق جديدة للسفر.</p>
+            <div class="hero-cta">
+                <a href="http://www.youtube.com/@QassemTraveler" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-solid fa-play"></i>
+                    ▶ مشاهدة القناة
+                </a>
+                <a href="http://www.youtube.com/@QassemTraveler" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fa-brands fa-youtube"></i>
+                    اشترك في القناة
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 & 3. ABOUT THE CHANNEL & ABOUT AHMED -->
+    <section>
+        <div class="container">
+            <div class="about-grid">
+                <!-- About Channel -->
+                <div class="card about-card">
+                    <div>
+                        <div class="about-icon">
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                        <h3>عن Qassem Traveler</h3>
+                        <p>Qassem Traveler هي قناة تهتم بالسفر والسياحة واكتشاف العالم، وتركز على تقديم محتوى يساعدك على التعرف على الدول والوجهات المختلفة قبل اتخاذ قرار السفر إليها.</p>
+                        <br>
+                        <p>نتكلم عن المدن والدول، الأماكن السياحية، طبيعة الحياة، تكاليف السفر، المميزات والعيوب، وفرص السفر والتطوع، مع اهتمام خاص بالوجهات الأوروبية والوجهات التي تستحق الاكتشاف.</p>
+                    </div>
+                </div>
+
+                <!-- About Ahmed -->
+                <div class="card about-card">
+                    <div>
+                        <div class="about-icon">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+                        <h3>من هو أحمد؟</h3>
+                        <p>أنا أحمد، صانع محتوى مهتم بالسفر واكتشاف الدول والثقافات المختلفة، وبشارك رحلتي في البحث عن أفضل الوجهات والفرص المتاحة للسفر حول العالم.</p>
+                        <br>
+                        <p>من خلال Qassem Traveler بحاول أقدم محتوى عملي وبسيط يساعدك تعرف البلد بشكل أفضل قبل ما تسافر، سواء كنت بتفكر في السياحة، اكتشاف مكان جديد، أو البحث عن فرص للتطوع والسفر.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WHAT YOU WILL FIND ON THE CHANNEL -->
+    <section style="background-color: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div class="section-header">
+                <h2>هتلاقي إيه على القناة؟</h2>
+                <p>محتوى متنوع وشامل لتخطيط رحلتك القادمة بأفضل طريقة</p>
+            </div>
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="card feature-card">
+                    <span class="feature-icon">✈️</span>
+                    <h3>السفر والسياحة</h3>
+                    <p>اكتشف وجهات جديدة حول العالم وتعرف على أهم الأماكن التي تستحق الزيارة.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card feature-card">
+                    <span class="feature-icon">🌍</span>
+                    <h3>دول حول العالم</h3>
+                    <p>معلومات عن الدول والمدن والثقافات المختلفة بطريقة بسيطة ومباشرة.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card feature-card">
+                    <span class="feature-icon">🇪🇺</span>
+                    <h3>أوروبا</h3>
+                    <p>اكتشف الوجهات الأوروبية، تكاليف السفر، الحياة، وأهم المعلومات التي تحتاجها قبل السفر.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="card feature-card">
+                    <span class="feature-icon">🤝</span>
+                    <h3>التطوع حول العالم</h3>
+                    <p>اكتشف فرص وتجارب التطوع والسفر، خاصة الفرص الموجودة في أوروبا ومختلف دول العالم.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="card feature-card">
+                    <span class="feature-icon">🧳</span>
+                    <h3>نصائح السفر</h3>
+                    <p>معلومات وأفكار تساعدك تخطط لرحلتك وتفهم الوجهة قبل السفر.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TRAVEL & VOLUNTEERING -->
+    <section>
+        <div class="container">
+            <div class="volunteering-banner">
+                <div class="volunteering-text">
+                    <h3>السفر مش بس سياحة</h3>
+                    <p>السفر ممكن يكون أكتر من مجرد رحلة قصيرة.</p>
+                    <p>ممكن يكون فرصة لاكتشاف ثقافات جديدة، التعرف على أشخاص من دول مختلفة، خوض تجارب جديدة، أو حتى المشاركة في فرص تطوع حول العالم.</p>
+                    <p>وعشان كده محتوى Qassem Traveler بيهتم أيضًا بالتطوع والسفر، خصوصًا الفرص والوجهات الموجودة في أوروبا وحول العالم.</p>
+                    <div class="volunteering-tags">
+                        <span class="tag"><i class="fa-solid fa-plane"></i> Travel</span>
+                        <span class="tag"><i class="fa-solid fa-globe-europe"></i> Europe</span>
+                        <span class="tag"><i class="fa-solid fa-handshake"></i> Volunteering</span>
+                        <span class="tag"><i class="fa-solid fa-users"></i> Culture</span>
+                    </div>
+                </div>
+                <div class="volunteering-visual">
+                    <div class="visual-circle"></div>
+                    <div class="visual-box">
+                        <i class="fa-solid fa-hands-holding-circle" style="font-size: 3rem; color: #38bdf8; margin-bottom: 15px;"></i>
+                        <h4 style="color: #fff; font-size: 1.3rem;">تجارب وفرص عالمية</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 8px;">استكشف أبعادًا جديدة للسفر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. DESTINATIONS -->
+    <section style="background-color: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div class="section-header">
+                <h2>وجهات اكتشفناها</h2>
+                <p>نماذج وأمثلة من الدول والوجهات التي يتناولها محتوى القناة</p>
+            </div>
+            <div class="destinations-grid">
+                <!-- Albania -->
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1580835845971-a393b73bf370?auto=format&fit=crop&w=600&q=80" alt="ألبانيا">
+                    <div class="destination-overlay">
+                        <h3>🇦🇱 ألبانيا</h3>
+                        <span>اكتشف الوجهة</span>
+                    </div>
+                </div>
+                <!-- Panama -->
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1580619305218-8423a7ef79b4?auto=format&fit=crop&w=600&q=80" alt="بنما">
+                    <div class="destination-overlay">
+                        <h3>🇵🇦 بنما</h3>
+                        <span>اكتشف الوجهة</span>
+                    </div>
+                </div>
+                <!-- Georgia -->
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=600&q=80" alt="جورجيا">
+                    <div class="destination-overlay">
+                        <h3>🇬🇪 جورجيا</h3>
+                        <span>اكتشف الوجهة</span>
+                    </div>
+                </div>
+                <!-- Japan -->
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80" alt="اليابان">
+                    <div class="destination-overlay">
+                        <h3>🇯🇵 اليابان</h3>
+                        <span>اكتشف الوجهة</span>
+                    </div>
+                </div>
+                <!-- Sri Lanka -->
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=600&q=80" alt="سريلانكا">
+                    <div class="destination-overlay">
+                        <h3>🇱🇰 سريلانكا</h3>
+                        <span>اكتشف الوجهة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. WHY FOLLOW QASSEM TRAVELER -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>ليه تتابع Qassem Traveler؟</h2>
+            </div>
+            <div class="why-grid">
+                <div class="card why-item">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <div class="why-text">
+                        <h3>اكتشف وجهات جديدة</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">التعرف على أفكار وأماكن مميزة وغير تقليدية حول العالم.</p>
+                    </div>
+                </div>
+                <div class="card why-item">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <div class="why-text">
+                        <h3>معلومات تساعدك قبل السفر</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">تغطية للتكاليف والمميزات والعيوب للتخطيط بشكل صحيح.</p>
+                    </div>
+                </div>
+                <div class="card why-item">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-passport"></i>
+                    </div>
+                    <div class="why-text">
+                        <h3>اهتمام خاص بالوجهات الأوروبية</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">تفاصيل وافية عن الحياة والسفر داخل دول أوروبا.</p>
+                    </div>
+                </div>
+                <div class="card why-item">
+                    <div class="why-icon">
+                        <i class="fa-solid fa-people-carry-box"></i>
+                    </div>
+                    <div class="why-text">
+                        <h3>اكتشاف فرص وتجارب التطوع</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">معرفة سبل السفر البديلة والتطوع في مختلف الدول.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FEATURED VIDEOS -->
+    <section style="background-color: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div class="featured-banner">
+                <i class="fa-brands fa-youtube"></i>
+                <h3>شاهد أحدث محتوى</h3>
+                <p>يمكنك التوجه مباشرًا إلى القناة لمشاهدة جميع الفيديوهات، الرحلات، والتغطيات المتاحة حاليًا.</p>
+                <a href="http://www.youtube.com/@QassemTraveler" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    شاهد الفيديوهات على YouTube &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FINAL CTA -->
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2>جاهز تكتشف العالم؟ 🌍</h2>
+            <p>تابع Qassem Traveler واكتشف وجهات جديدة، معلومات عن السفر والسياحة، فرص التطوع، وتجارب من مختلف أنحاء العالم.</p>
+            <a href="http://www.youtube.com/@QassemTraveler" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 16px 36px; font-size: 1.15rem;">
+                <i class="fa-brands fa-youtube"></i>
+                اشترك في القناة على YouTube
+            </a>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Qassem Traveler</div>
+            <div class="footer-quote">"السفر يبدأ بخطوة... وربما الخطوة الأولى تكون من هنا. 🌍"</div>
+            <div class="footer-links">
+                <a href="http://www.youtube.com/@QassemTraveler" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-youtube"></i>
+                    YouTube
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
